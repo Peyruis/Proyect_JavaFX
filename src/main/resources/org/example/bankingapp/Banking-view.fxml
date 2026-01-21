@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="651.0" prefWidth="986.0" stylesheets="@Styles/styles_view.css" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.bankingapp.Controllers.BankController">
+   <children>
+      <HBox prefHeight="651.0" prefWidth="986.0">
+         <children>
+            <VBox prefHeight="651.0" prefWidth="261.0" styleClass="vbox-estandar">
+               <children>
+                  <Label fx:id="lblCuentaActual" text="Cuenta" />
+                  <Separator prefWidth="200.0" />
+                  <Button mnemonicParsing="false" onAction="#btnDeposit" prefHeight="77.0" prefWidth="245.0" text="Depositar" />
+                  <Button mnemonicParsing="false" onAction="#btnRetirar" prefHeight="77.0" prefWidth="245.0" text="Retirar" />
+                  <Button mnemonicParsing="false" onAction="#btnTransfer" prefHeight="77.0" prefWidth="245.0" text="Transferir" />
+                  <Button mnemonicParsing="false" onAction="#switchToScene" prefHeight="77.0" prefWidth="245.0" styleClass="return-login" text="Volver a login" />
+               </children>
+            </VBox>
+            <Pane prefHeight="651.0" prefWidth="758.0" styleClass="pane-main">
+               <children>
+                  <Label layoutX="142.0" layoutY="94.0" prefHeight="28.0" prefWidth="128.0" text="Ingrese el monto : " textFill="WHITE" />
+                  <TextField fx:id="txtAmount" layoutX="136.0" layoutY="145.0" />
+                  <Label layoutX="270.0" layoutY="23.0" prefHeight="28.0" prefWidth="120.0" text="OPERACION" />
+                  <Label fx:id="lbl_saldo" layoutX="450.0" layoutY="136.0" text="Saldo : " />
+                  <RadioButton fx:id="radiobtnShowSaldo" layoutX="443.0" layoutY="79.0" mnemonicParsing="false" onAction="#rbtnShowSaldo" text="Mostrar saldo" />
+               </children></Pane>
+         </children>
+      </HBox>
+   </children>
+</AnchorPane>

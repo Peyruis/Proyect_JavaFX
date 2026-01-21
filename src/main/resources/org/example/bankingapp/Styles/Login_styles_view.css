@@ -1,0 +1,61 @@
+
+
+
+
+.root {
+
+    -fx-min-height: 650px
+
+}
+
+#first_pane {
+
+ -fx-background-color : #7cb5ea;
+
+}
+
+#pane_form {
+    -fx-background-color : #fff;
+    -fx-background-radius : 10px;
+
+}
+
+
+
+
+
+.button {
+    -fx-font-size : 23px;
+    -fx-font-weight : bold;
+    -fx-background-radius : 10px;
+
+}
+
+
+.title {
+    -fx-background-color : #6195d4;
+    -fx-text-fill : #FAFAFA;
+    -fx-font-size : 28px;
+
+}
+
+.title_frm {
+    -fx-text-fill : #000;
+    -fx-font-size : 24px;
+    -fx-font-weight : bold;
+}
+
+.txt_fields {
+    -fx-font-size : 16px;
+    -fx-font-weight: bold;
+
+}
+
+#fields {
+
+    -fx-border-width : 1.5px;
+    -fx-border-color : #ccc;
+    -fx-border-radius : 10px;
+    -fx-background-radius: 10;
+
+}
